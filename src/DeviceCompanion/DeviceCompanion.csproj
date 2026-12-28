@@ -19,9 +19,9 @@
   <ItemGroup>
     <Compile Remove="Platform/Linux/**/*.cs" Condition="'$(DevicePlatform)' == 'Windows'" />
     <Compile Remove="Platform/Windows/**/*.cs" Condition="'$(DevicePlatform)' == 'Linux'" />
-    <PackageReference Include="Avalonia" Version="12.2.1" />
-    <PackageReference Include="Avalonia.Desktop" Version="12.2.1" />
-    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.1" />
+    <PackageReference Include="Avalonia" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Desktop" Version="12.2.2" />
+    <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.2" />
     <EmbeddedResource Include="../../assets/device-companion.ico" LogicalName="DeviceCompanion.Icon" />
     <EmbeddedResource Include="../../devices/*.json" LogicalName="DeviceCompanion.Devices.%(Filename)%(Extension)" />
     <EmbeddedResource Include="Localization/*.json" LogicalName="DeviceCompanion.Localization.%(Filename)%(Extension)">
